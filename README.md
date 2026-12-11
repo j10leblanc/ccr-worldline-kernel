@@ -24,7 +24,7 @@ Writes are $\Delta\tau = 2\ell_P/c$ apart. This repository sums $K$ directly ove
 
 Full table: [`results.md`](results.md). The main ones:
 
-- **Spectrum (10.12).** The discrete sum matches Bose–Einstein at $T_U$ plus $\varepsilon^2/6\pi$ to within $3\times10^{-14}\,\varepsilon$ for $\varepsilon \in \{0.01, 0.1, 0.3\}$ and $\omega\Delta\tau$ up to $4\varepsilon$. That is double-precision round-off: the identity is exact below the ceiling $\omega \sim \pi/\Delta\tau$.
+- **Spectrum (10.12).** The discrete sum matches Bose–Einstein at $T_U$ plus $\varepsilon^2/6\pi$ to within $3\times10^{-14}\,\varepsilon$ for $\varepsilon \in \lbrace 0.01, 0.1, 0.3 \rbrace$ and $\omega\Delta\tau$ up to $4\varepsilon$. That is double-precision round-off: the identity is exact below the ceiling $\omega \sim \pi/\Delta\tau$.
 - **Shortfall (10.10).** It agrees with $-\varepsilon/\pi + \varepsilon^2/6\pi$ to 12 digits.
 - **Kernel power.** The fitted order in $a$ is 0.50, 1.00, 1.50, 1.89 and 2.00 for $p$ = 1.5, 2, 2.5, 3 and 4. At $p=3$ the order falls short of 2 because of a log correction.
 - **Cutoff.** The shed rate is $(a/2\pi c)(1-\varepsilon/6)$. At $a=g$, $\varepsilon/6 \approx 3\times10^{-52}$.
