@@ -1,0 +1,16 @@
+[project]
+name = "ccr-worldline-kernel"
+version = "0.1.0"
+description = "Numerical checks of the discrete worldline kernel of Causal Capacity Relativity: Unruh and de Sitter temperatures from a sum over earlier writes"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "matplotlib>=3.5"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["ccr_kernel"]
